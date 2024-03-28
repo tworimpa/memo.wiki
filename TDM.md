@@ -29,7 +29,7 @@
 
 ## Test Data Augmentation
   - ML 에서는 학습 데이터 부족 부분을 보강 
-  - Test Data 부족 부분 보강 (Language, 개수, 컨텐츠 종류)
+  - Test Data 부족 부분 보강 (개수, Language별 등)
   - LLM and Generative AI 기반 contents 생성 (POC)
 
 
