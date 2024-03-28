@@ -13,12 +13,14 @@ What is TDM
 
 a + TDM
 - Test Data 관리
+
 app 테스트시 Test 환경 셋업시 Test Data 제공
   - 재사용
   - 분석
   - 공유 / 다운로드
 
 - Test Data 생성
+
 손쉽게 데이터 추가
   - Test Data Augmentation
   - Select expert data
