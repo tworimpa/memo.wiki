@@ -1,8 +1,8 @@
-Test Data
+## Test Data
 - 테스트 데이터는 애플리케이션(소프트웨어, 웹, 모바일 애플리케이션, API 등)의 테스트 과정에서 사용되는 입력 값의 집합이다.
 이 값들은 실제 시나리오에서 사용자가 시스템에 무엇을 입력할 것인지를 나타낸다.
  
-What is TDM
+## What is TDM
 
 데이터 세트를 계획, 생성 및 유지하는 과정
 - 적절한 테스트 사례에 적합한 데이터인지 확인
@@ -11,7 +11,7 @@ What is TDM
 
 테스터는 일반적으로 테스트 스크립트를 작성하여 시스템에 입력할 올바른 유형의 값을 자동으로 동적으로 식별하고 해당 데이터에 어떻게 반응하는지 볼 수 있습니다.
 
-a + TDM
+##  a + TDM
 - Test Data 관리 (app 테스트시 Test 환경 셋업시 Test Data 제공)
   - 재사용 (매뉴얼/자동화)
   - 공유
@@ -20,4 +20,7 @@ a + TDM
 - Test Data 생성 (손쉽게 데이터 추가)
   - Test Data Augmentation
   - Select expert data
+
+## Test Data Augmentation (poc)
+  - LLM and Generative AI 기반 contents 생성
 
