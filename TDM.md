@@ -22,7 +22,6 @@ a + TDM
     - Select expert data
 
  - Test Data 관리
-    - 분석
     - 재사용
-    - 공유
-    - 다운로드
+    - 분석
+    - 공유 / 다운로드
