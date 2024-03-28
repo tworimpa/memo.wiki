@@ -24,3 +24,8 @@
 ## Test Data Augmentation (poc)
   - LLM and Generative AI 기반 contents 생성
 
+## TODO & Issue
+- TDM 기반 효율적으로 개발 (GHES,BART,G 연계)
+- Test Data 생성 기능 확장 
+  - 연락처, 이미지, 문서 등
+- 다양한 Test Data 주입 시나리오 
