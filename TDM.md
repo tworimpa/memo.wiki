@@ -17,7 +17,9 @@ a + TDM
   - 자동화 테스트시 다운로드
 
 - Test Data 생성
-  - Test Data Augmentation 을 통한 Test 품질 향상
+  - 손쉽게 데이터 추가
+    - Test Data Augmentation
+    - Select expert data
 
  - Test Data 관리
     - 재사용
