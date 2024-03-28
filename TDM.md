@@ -40,6 +40,13 @@
 - Test Data 주입 시나리오 다양화
 
 ## Reference
+- https://katalon.com/resources-center/blog/what-is-test-data-management
+- https://www.k2view.com/what-is-test-data-management/
+- https://www.parasoft.com/solutions/test-data-management/
+- xxxxx
+- https://www.curiositysoftware.ie/enterprise-test-data
+- https://www.curiositysoftware.ie/resources/test-data
+- https://www.baeldung.com/cs/ml-data-augmentation
 - https://www.algolia.com/blog/ai/large-language-models-llms-vs-generative-ai-whats-the-difference/
 - https://aws.amazon.com/ko/what-is/retrieval-augmented-generation/
-- 
+- https://huggingface.co/
