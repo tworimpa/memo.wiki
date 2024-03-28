@@ -12,16 +12,14 @@ What is TDM
 테스터는 일반적으로 테스트 스크립트를 작성하여 시스템에 입력할 올바른 유형의 값을 자동으로 동적으로 식별하고 해당 데이터에 어떻게 반응하는지 볼 수 있습니다.
 
 a + TDM
-- app 테스트시 Test 환경 셋업시 Test Data 제공
-  - 매뉴얼 테스트시 다운로드
-  - 자동화 테스트시 다운로드
+- Test Data 관리
+app 테스트시 Test 환경 셋업시 Test Data 제공
+  - 재사용
+  - 분석
+  - 공유 / 다운로드
 
 - Test Data 생성
-  - 손쉽게 데이터 추가
-    - Test Data Augmentation
-    - Select expert data
+손쉽게 데이터 추가
+  - Test Data Augmentation
+  - Select expert data
 
- - Test Data 관리
-    - 재사용
-    - 분석
-    - 공유 / 다운로드
