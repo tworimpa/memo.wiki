@@ -21,8 +21,9 @@
   - 분석
 
 - Test Data 생성 (손쉽게 데이터 추가)
-  - Test Data Augmentation
+  - Upload
   - Select expert data
+  - AI 기반 Test Data Augmentation
 
 ## Test Data Augmentation (poc)
   - LLM and Generative AI 기반 contents 생성
