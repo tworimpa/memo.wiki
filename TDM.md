@@ -46,6 +46,7 @@
 - https://katalon.com/resources-center/blog/what-is-test-data-management
 - https://www.k2view.com/what-is-test-data-management/
 - https://www.parasoft.com/solutions/test-data-management/
+- https://www.promptingguide.ai/
 - xxxxx
 - https://www.curiositysoftware.ie/enterprise-test-data
 - https://www.curiositysoftware.ie/resources/test-data
